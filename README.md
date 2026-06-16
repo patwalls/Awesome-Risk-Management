@@ -47,6 +47,7 @@ Software that helps you to quantify risk.
 - [GNU Octave](https://octave.org/) MATLAB compatible math software by GNU Foundation
   - [Online IDE](https://octave-online.net/)
 - [Gretl](https://gretl.en.softonic.com/) Software for regression and time series analysis by GNU Project
+- [Superhighway](https://superhighway.walls.sh/guides/insurtech-research-agent) Live web search API for AI agents — guide for building a Python agent that researches insurance markets, carrier risk, and underwriting/loss trends. Pay-per-call with USDC via x402.
 
 ## Articles
 Interesting articles on risk management that I came accross. The articles I have read are marked as such with summary/takeaway.
